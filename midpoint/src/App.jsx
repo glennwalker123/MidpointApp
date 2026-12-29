@@ -998,7 +998,7 @@ const LEVELS = [
         fact: "The first synthetic dye in history. William Perkin, eighteen years old, was trying to synthesise quinine to treat malaria. He produced a purple sludge instead. By twenty-one he was rich. By thirty-six, retired." },
       { a: { l: 0.20, c: 0.16, h: 260 }, b: { l: 0.40, c: 0.20, h: 280 },
         midpointName: "Klein Blue",
-        fact: "Yves Klein patented this exact shade in 1960. He claimed the colour itself as a work of art. International Klein Blue is the only colour ever to be legally owned by an artist." },
+        fact: "Yves Klein registered the formula for this blue in 1960, and gave it his own name. People often say he patented it. He never did." },
       { a: { l: 0.55, c: 0.18, h: 100 }, b: { l: 0.75, c: 0.22, h: 120 },
         midpointName: "Acid Green",
         fact: "Engineered to be the most visible colour to the human eye. Hi-vis vests, tennis balls, traffic cones — all calibrated to a wavelength our cones detect most efficiently. A safety colour, by design." },
